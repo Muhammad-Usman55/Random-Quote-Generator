@@ -8,11 +8,10 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 **A beautiful, full-stack bilingual quote generator with 9 live sources, user authentication, favorites management, and an admin dashboard.**
 
-[Live Demo](#) • [Features](#-features) • [Installation](#-installation) • [API Docs](#-api-documentation)
+[Features](#-features) • [Installation](#-installation) • [API Docs](#-api-documentation)
 
 </div>
 
@@ -154,7 +153,7 @@ QuoteGen/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/quotegen.git
+   git clone https://github.com/Muhammad-Usman55/Random-Quote-Generator.git
    cd quotegen
    ```
 
@@ -374,3 +373,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 </div>
 
+
+
+## Local development and data protection
+
+Keep API keys, authentication configuration, local databases and OAuth credentials out of version control. Use test accounts and non-sensitive sample data during development. A local database is already tracked in this repository; review its contents and commit history before distributing or deploying the application. The ignore rules do not remove existing tracked files. No standalone LICENSE file was found at the repository root; confirm redistribution rights with the maintainer.
